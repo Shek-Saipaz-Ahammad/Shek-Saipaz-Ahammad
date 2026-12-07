@@ -1,7 +1,7 @@
 
 # Hey there! 👋 I'm Shek Saipaz Ahammad
 
-### Aspiring Java Backend Developer | Software Development
+### Aspiring Software Engineer | Java Backend Development
 
 I'm a BCA graduate passionate about building software applications and developing strong backend engineering skills.
 
