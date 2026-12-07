@@ -6,7 +6,6 @@ I'm a BCA graduate passionate about building software applications and developin
 Currently focusing on Java and backend development, with an interest in building scalable, reliable, and maintainable applications.
 
 🚀 What I'm Learning
-
 Java & Object-Oriented Programming
 Spring Boot & REST API Development
 MySQL & Database Management
@@ -16,7 +15,6 @@ Git & GitHub
 Backend System Design
 
 🛠️ Technologies & Tools
-
 Languages: Java, C
 Backend: Spring Boot (Learning)
 Database: MySQL (Learning)
