@@ -1,15 +1,34 @@
-## Hello, I'm Shek Saipaz Ahammad!👋
+Hey there! 👋 I'm Shek Saipaz Ahammad
+Aspiring Java Backend Developer | Software Development
 
+I'm a BCA graduate passionate about building software applications and developing strong backend engineering skills.
 
+Currently focusing on Java and backend development, with an interest in building scalable, reliable, and maintainable applications.
 
+🚀 What I'm Learning
 
+Java & Object-Oriented Programming
+Spring Boot & REST API Development
+MySQL & Database Management
+Hibernate & Spring Data JPA
+Data Structures & Algorithms
+Git & GitHub
+Backend System Design
 
--  🔭 I’m currently working on Networking and Firewalls.
-- 🌱 I’m currently learning Advanced Networking Concepts and Labs.
-- 👯 I’m looking to collaborate on Networking and Python Projects.
-- 🤔 I’m looking for help with Network/Design(routing & switching).
-- 💬 Ask me about CCNA OSI and TCP/IP
-- 📫 How to reach me:Linkedin-Shek Saipaz Ahammad
-- 😄 Pronouns:He/Him
-- ⚡ Fun fact:I spend my day solving Packet Tracer labs, lift weights in the gym, and still find time to study.
+🛠️ Technologies & Tools
 
+Languages: Java, C
+Backend: Spring Boot (Learning)
+Database: MySQL (Learning)
+Tools: Git, GitHub, IntelliJ IDEA, Postman
+Currently Exploring: Docker, Redis, Microservices
+
+📌 Featured Projects
+
+My repositories will showcase practical software development projects, backend applications, and full-stack implementations.
+
+🎯 My Goal
+
+To grow as a Java Backend Developer by building real-world applications, writing clean code, and continuously improving my software engineering skills.
+
+Building, learning, and improving — one project at a time.
